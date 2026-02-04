@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="menu-btn" onclick="openNav()">☰</div>
+
+<div id="sidebar">
+    <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">×</a>
+    <a href="index.html" onclick="closeNav()">Home</a>
+    <a href="feed.html" onclick="closeNav()">Feed</a>
+    <a href="donate.html" onclick="closeNav()">Donate</a>
+</div>
+
+<header>
+<h1>Support My Work</h1>
+<p>Click on a bank logo to view account details</p>
+</header>
+
+<section>
+<h2>Donation Accounts</h2>
+<div class="flip-container">
+
+  <!-- UBA -->
+  <div class="flip-card" onclick="flipCard(this)">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="images/uba.png" alt="UBA">
+      </div>
+      <div class="flip-card-back">
+        <p>UBA</p>
+        <p>2283712793</p>
+        <p>Bethshuah D Joseph</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Opay -->
+  <div class="flip-card" onclick="flipCard(this)">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="images/opay.png" alt="Opay">
+      </div>
+      <div class="flip-card-back">
+        <p>Opay</p>
+        <p>9125154242</p>
+        <p>Bethshuah D Joseph</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Moniepoint -->
+  <div class="flip-card" onclick="flipCard(this)">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="images/moniepoint.png" alt="Moniepoint">
+      </div>
+      <div class="flip-card-back">
+        <p>Moniepoint</p>
+        <p>9125154242</p>
+        <p>Bethshuah D Joseph</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<footer>&copy; 2026 | Bethshuah D. Joseph</footer>
+<script src="script.js"></script>
+</body>
+</html>

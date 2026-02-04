@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bethshuah D. Joseph Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-animation"></div>
+
+  <!-- MENU BUTTON -->
+  <div class="menu-btn" onclick="openNav()">☰</div>
+
+  <!-- SIDEBAR -->
+  <div id="sidebar">
+      <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">×</a>
+      <a href="index.html" onclick="closeNav()">Home</a>
+      <a href="feed.html" onclick="closeNav()">Feed</a>
+      <a href="donate.html" onclick="closeNav()">Donate</a>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+      <h1>Bethshuah D. Joseph</h1>
+      <p>Matric No: TSU/FSC/CS/24/1282</p>
+      <p>Department of Computer Science</p>
+      <p>Taraba State University, Jalingo</p>
+      <a href="CV/Bethshuah_CV.pdf" download class="cv-btn">Download My CV</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+      <h2>About Me</h2>
+      <p>I am Bethshuah D. Joseph, a 200 Level Computer Science student from Takum, Taraba State. I want to become a great software engineer, graphics designer, and photographer.</p>
+  </section>
+
+  <!-- DETAILS -->
+  <section>
+      <h2>Personal Details</h2>
+      <ul>
+          <li>Level: 200</li>
+          <li>State: Taraba</li>
+          <li>Email: bethshuah@gmail.com</li>
+      </ul>
+  </section>
+
+  <!-- SLIDESHOW -->
+  <section>
+      <h2>My Pictures</h2>
+      <div class="slideshow-container">
+          <span class="arrow left" onclick="prevImage()">&#10094;</span>
+          <img id="slide" src="images/pic1.jpg" alt="My Picture">
+          <span class="arrow right" onclick="nextImage()">&#10095;</span>
+      </div>
+  </section>
+
+  <!-- SOCIAL MEDIA -->
+  <section>
+      <h2>Connect With Me</h2>
+      <div class="social-icons">
+          <a href="https://facebook.com/profile.php?id=61579632291510" target="_blank">
+              <img src="images/facebook.png" alt="Facebook">
+          </a>
+          <a href="https://instagram.com/iamclo_ud" target="_blank">
+              <img src="images/instagram.png" alt="Instagram">
+          </a>
+          <a href="https://twitter.com/BethshuahJoseph" target="_blank">
+              <img src="images/x.png" alt="X">
+          </a>
+          <a href="https://github.com/Cloud001-dev" target="_blank">
+              <img src="images/github.png" alt="GitHub">
+          </a>
+      </div>
+
+  </section>
+
+  <footer>&copy; 2026 | Bethshuah D. Joseph</footer>
+  <script src="script.js"></script>
+</body>
+</html>

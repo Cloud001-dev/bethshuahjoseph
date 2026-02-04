@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Media Feed</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="menu-btn" onclick="openNav()">☰</div>
+
+<div id="sidebar">
+    <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">×</a>
+    <a href="index.html" onclick="closeNav()">Home</a>
+    <a href="feed.html" onclick="closeNav()">Feed</a>
+    <a href="donate.html" onclick="closeNav()">Donate</a>
+</div>
+
+<header>
+<h1>Social Media Feed</h1>
+<p>View my latest posts!</p>
+</header>
+
+<!-- Feed Switch Buttons -->
+<div class="feed-buttons">
+    <button onclick="showFeed('facebook')">Facebook</button>
+    <button onclick="showFeed('instagram')">Instagram</button>
+</div>
+
+<!-- Facebook Feed -->
+<div id="facebook-feed" class="feed-container">
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous"
+    src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v17.0"></script>
+    <div class="fb-page"
+         data-href="https://www.facebook.com/profile.php?id=61579632291510"
+         data-tabs="timeline"
+         data-width="500"
+         data-height="600"
+         data-small-header="false"
+         data-adapt-container-width="true"
+         data-hide-cover="false"
+         data-show-facepile="true"></div>
+</div>
+
+<!-- Instagram Feed -->
+<div id="instagram-feed" class="feed-container" style="display:none;">
+    <iframe src="https://www.instagram.com/iamclo_ud/embed" width="400" height="600" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+</div>
+
+<footer>&copy; 2026 | Bethshuah D. Joseph</footer>
+<script src="script.js"></script>
+<script>
+function showFeed(feed) {
+    const fb = document.getElementById('facebook-feed');
+    const insta = document.getElementById('instagram-feed');
+    if(feed === 'facebook'){
+        fb.style.display = 'block';
+        insta.style.display = 'none';
+    } else {
+        fb.style.display = 'none';
+        insta.style.display = 'block';
+    }
+}
+</script>
+</body>
+</html>
